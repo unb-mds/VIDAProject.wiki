@@ -105,8 +105,7 @@
 | 6.1.1 | 📑 Criar um board Kanban “Sprint 10” no Notion                                              |             | 🟩 To Do   |
 | 6.1.2 | 📌 Adicionar colunas: To Do, In Progress, Review, Done                                      |             | 🟩 To Do   |
 | 6.1.3 | 🗂️ Criar cards para cada tarefa listada nos Epicos 1–5                                      |             | 🟩 To Do   |
-| 6.1.4 | 🔮 Adicionar cards de alta prioridade para tarefas chave da **Sprint 11**                  |             | 🟩 To Do   |
-| 6.1.5 | 🔗 Linkar cada card Notion à issue correspondente no GitHub                                 |             | 🟩 To Do   |
+| 6.1.4 | 🔗 Linkar cada card Notion à issue correspondente no GitHub                                 |             | 🟩 To Do   |
 
 ---
 
