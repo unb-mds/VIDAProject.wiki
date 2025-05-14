@@ -1,4 +1,4 @@
-# 🧭 Sprint 1 — Setup Inicial, Arquitetura e Spike de Voz
+# 🧭 Sprint 10 — Setup Inicial, Arquitetura e Spike de Voz
 
 📅 **Duração:** 1 semana  
 🎯 **Objetivo da Sprint:**  
@@ -94,7 +94,7 @@
 
 ---
 
-## ✅ Check-list da Sprint 1
+## ✅ Check-list da Sprint 10
 
 - [ ] Repositório bem estruturado no GitHub  
 - [ ] Projeto FastAPI rodando com healthcheck  
@@ -105,5 +105,3 @@
 - [ ] Responsáveis atribuídos a todas as tarefas  
 
 ---
-
-*Use esta documentação diretamente no README.md ou em uma Wiki do GitHub para guiar sua equipe durante a Sprint!*
