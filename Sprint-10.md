@@ -1,4 +1,4 @@
-# 🧭 Sprint 10 — Setup Inicial, Arquitetura e Spike de Voz
+# 🧭 Sprint 10 — Setup Inicial, Organização, Arquitetura, Spike de Voz e Telas
 
 📅 **Duração:** 1 semana  
 🎯 **Objetivo da Sprint:**  
