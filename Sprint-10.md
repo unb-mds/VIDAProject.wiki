@@ -3,8 +3,9 @@
 📅 **Duração:** 1 semana  
 🎯 **Objetivo da Sprint:**  
 - Montar a base técnica do projeto  
-- Estruturar o repositório e a documentação, recuperando atrasos da equipe
-- Realizar testes iniciais de reconhecimento de voz (Spike)
+- Estruturar o repositório e a documentação, recuperando atrasos da equipe  
+- Realizar testes iniciais de reconhecimento de voz (Spike)  
+- Organizar quadro Kanban no Notion com as tarefas desta sprint e preparar para a próxima
 
 ---
 
@@ -12,10 +13,11 @@
 
 - ✅ README.md e CONTRIBUTING.md atualizados  
 - ✅ Arquitetura FastAPI funcionando com healthcheck  
-- ✅ Banco PostgreSQL conectado e modelos iniciais definidos  
+- ✅ Banco PostgreSQL (via Docker) conectado e modelos iniciais definidos  
 - ✅ Fluxo do usuário desenhado + telas no Figma  
 - ✅ Spike funcional de biometria de voz (Resemblyzer)  
-- ✅ Issues, milestones e sprints organizados no GitHub
+- ✅ Issues, milestones e sprints organizados no GitHub  
+- ✅ Quadro Kanban no Notion criado e tarefas desta sprint + próximas adicionadas
 
 ---
 
@@ -50,14 +52,14 @@
 
 ### 🗄️ Épico 3 – Banco de Dados
 
-**História 3.1 — Como dev backend, quero que o sistema se conecte a um banco de dados funcional.**
+**História 3.1 — Como dev backend, quero que o sistema se conecte a um banco de dados funcional via Docker.**
 
 | ID    | Tarefa                                                                                       | Responsável | Status     |
 |-------|----------------------------------------------------------------------------------------------|-------------|------------|
-| 3.1.1 | 🧱 Criar banco PostgreSQL com Docker                                                         |             | 🟩 To Do   |
-| 3.1.2 | 🔌 Configurar SQLAlchemy + sessão com `SessionLocal` e `get_db()`                           |             | 🟩 To Do   |
+| 3.1.1 | 🧱 Criar serviço PostgreSQL com Docker Compose                                               |             | 🟩 To Do   |
+| 3.1.2 | 🔌 Configurar SQLAlchemy + sessão com `SessionLocal` e `get_db()` em `app/dependencies/`     |             | 🟩 To Do   |
 | 3.1.3 | 🗃️ Criar modelos **User** e **VoiceEnrollment**                                              |             | 🟩 To Do   |
-| 3.1.4 | 🔄 Testar inserção e leitura de dados simples                                               |             | 🟩 To Do   |
+| 3.1.4 | 🔄 Testar inserção e leitura de dados simples via endpoint de exemplo (`/users/count`)      |             | 🟩 To Do   |
 
 ---
 
@@ -94,14 +96,29 @@
 
 ---
 
+### 📋 Épico 6 – Quadro Kanban no Notion
+
+**História 6.1 — Como Scrum Master, quero um quadro Kanban no Notion para acompanhar esta sprint e já planejar a próxima.**
+
+| ID    | Tarefa                                                                                       | Responsável | Status     |
+|-------|----------------------------------------------------------------------------------------------|-------------|------------|
+| 6.1.1 | 📑 Criar um board Kanban “Sprint 10” no Notion                                              |             | 🟩 To Do   |
+| 6.1.2 | 📌 Adicionar colunas: To Do, In Progress, Review, Done                                      |             | 🟩 To Do   |
+| 6.1.3 | 🗂️ Criar cards para cada tarefa listada nos Epicos 1–5                                      |             | 🟩 To Do   |
+| 6.1.4 | 🔮 Adicionar cards de alta prioridade para tarefas chave da **Sprint 11**                  |             | 🟩 To Do   |
+| 6.1.5 | 🔗 Linkar cada card Notion à issue correspondente no GitHub                                 |             | 🟩 To Do   |
+
+---
+
 ## ✅ Check-list da Sprint 10
 
-- [ ] Repositório bem estruturado no GitHub  
-- [ ] Projeto FastAPI rodando com healthcheck  
-- [ ] Conexão com PostgreSQL testada  
-- [ ] Fluxo de usuário e wireframes no Figma prontos  
+- [ ] README.md e CONTRIBUTING.md atualizados  
+- [ ] FastAPI + healthcheck funcionando  
+- [ ] PostgreSQL (via Docker) integrado e testado  
+- [ ] Fluxo do usuário e wireframes no Figma prontos  
 - [ ] Spike de biometria de voz validado  
 - [ ] Issues, milestones e GitHub Projects configurados  
+- [ ] Quadro Kanban no Notion criado e pronto para Sprint 11  
 - [ ] Responsáveis atribuídos a todas as tarefas  
 
 ---
