@@ -101,17 +101,17 @@
 
 ---
 
-### 📋 Épico 6 – Quadro Kanban no Notion  
+### 📋 Épico 6 – Quadro Kanban no Projects do Github
 **Responsável: Paulo**
 
-**História 6.1 — Como Scrum Master, quero um quadro Kanban no Notion para acompanhar esta sprint e já planejar a próxima.**
+**História 6.1 — Como Scrum Master, quero um quadro Kanban no Projects do Github para acompanhar esta sprint e já planejar a próxima.**
 
 | ID    | Tarefa                                                                                       | Responsável | Status     |
 |-------|----------------------------------------------------------------------------------------------|-------------|------------|
-| 6.1.1 | 📑 Criar um board Kanban “Sprint 10” no Notion                                              | Paulo       | 🟩 To Do   |
+| 6.1.1 | 📑 Criar um board Kanban “Sprint 10” no Projects do Github                                              | Paulo       | 🟩 To Do   |
 | 6.1.2 | 📌 Adicionar colunas: To Do, In Progress, Review, Done                                      | Paulo       | 🟩 To Do   |
 | 6.1.3 | 🗂️ Criar cards para cada tarefa listada nos Epicos 1–5                                      | Paulo       | 🟩 To Do   |
-| 6.1.4 | 🔗 Linkar cada card Notion à issue correspondente no GitHub                                 | Paulo       | 🟩 To Do   |
+| 6.1.4 | 🔗 Linkar cada card Projects do Github à issue correspondente no GitHub                                 | Paulo       | 🟩 To Do   |
 
 ---
 
@@ -123,5 +123,5 @@
 - [ ] Fluxo do usuário e wireframes no Figma prontos  
 - [ ] Spike de biometria de voz validado  
 - [ ] Issues, milestones e GitHub Projects configurados  
-- [ ] Quadro Kanban no Notion criado e pronto para Sprint 11  
+- [ ] Quadro Kanban no Projects do Github criado e pronto para Sprint 11  
 - [ ] Responsáveis atribuídos a todas as tarefas  
